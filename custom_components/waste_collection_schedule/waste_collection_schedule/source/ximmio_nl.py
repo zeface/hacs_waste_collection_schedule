@@ -124,6 +124,12 @@ SERVICE_MAP = [
         "uuid": "280affe9-1428-443b-895a-b90431b8ca31",
         "company": "venlo",
     },
+    {
+        "title": "Mijn Blink",
+        "url": "https://www.mijnblink.nl/",
+        "uuid": "252d30d0-2e74-469c-8f1e-c0e2e434eb58",
+        "company": "mijnblink",
+    },
 ]
 
 
